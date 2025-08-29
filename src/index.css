@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 220 25% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 25%;
+
+    --primary: 174 77% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 25% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 174 77% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 0 0% 100%;
+    --ring: 174 77% 56%;
+
+    --radius: 0.75rem;
+
+    /* Task Management Colors */
+    --task-sidebar: 174 77% 56%;
+    --task-sidebar-foreground: 0 0% 100%;
+    --task-main: 0 0% 98%;
+    --task-card: 0 0% 100%;
+    --task-shadow: 220 25% 25% / 0.08;
+
+    /* Priority Colors */
+    --priority-high: 0 84% 60%;
+    --priority-medium: 36 100% 50%;
+    --priority-low: 60 100% 50%;
+
+    /* Progress Colors */
+    --progress-not-started: 220 25% 85%;
+    --progress-in-progress: 174 77% 56%;
+    --progress-completed: 142 71% 45%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(174 77% 56%), hsl(174 77% 65%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 98%));
+
+    /* Shadows */
+    --shadow-card: 0 2px 8px hsl(var(--task-shadow));
+    --shadow-hover: 0 4px 16px hsl(var(--task-shadow));
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 220 25% 18%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 25% 20%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 25% 20%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 174 77% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 25% 25%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 220 25% 25%;
+    --muted-foreground: 220 15% 65%;
+
+    --accent: 174 77% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 25% 25%;
+    --input: 220 25% 25%;
+    --ring: 174 77% 56%;
+
+    --task-sidebar: 174 77% 56%;
+    --task-sidebar-foreground: 0 0% 100%;
+    --task-main: 220 25% 18%;
+    --task-card: 220 25% 20%;
+    --task-shadow: 0 0% 0% / 0.2;
+
+    --priority-high: 0 84% 60%;
+    --priority-medium: 36 100% 50%;
+    --priority-low: 60 100% 50%;
+
+    --progress-not-started: 220 25% 35%;
+    --progress-in-progress: 174 77% 56%;
+    --progress-completed: 142 71% 45%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(174 77% 56%), hsl(174 77% 65%));
+    --gradient-card: linear-gradient(135deg, hsl(220 25% 20%), hsl(220 25% 22%));
+
+    --shadow-card: 0 2px 8px hsl(var(--task-shadow));
+    --shadow-hover: 0 4px 16px hsl(var(--task-shadow));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
